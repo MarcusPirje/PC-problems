@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/Marcus/CLionProjects/L9_tema/3.6/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\gcc.exe -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\3_6.dir\\main.c.obj -c C:\\Users\\Marcus\\CLionProjects\\L9_tema\\3.6\\main.c",
+  "file": "C:/Users/Marcus/CLionProjects/L9_tema/3.6/main.c",
+  "output": "C:/Users/Marcus/CLionProjects/L9_tema/3.6/cmake-build-debug/CMakeFiles/3_6.dir/main.c.obj"
+}
+]
